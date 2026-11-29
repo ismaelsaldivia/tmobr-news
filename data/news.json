@@ -1,31 +1,194 @@
 {
- "updated_utc": "2026-11-28T14:34:19Z",
- "edition": "11:34",
+ "updated_utc": "2026-11-29T08:19:17Z",
+ "edition": "05:19",
  "curated": true,
- "chart": null,
+ "chart": {
+  "title": "Data center de 100 MW gera 12 mil empregos e R$ 25 bilhões ao Brasil",
+  "value": "R$ 25 bilhões",
+  "total": "",
+  "value_label": "economic impact",
+  "total_label": "",
+  "id": "4727bb936e"
+ },
  "numbers": [
   {
-   "value": "R$ 540 milhões",
-   "label": "custo anual estimado da agência de cibersegurança",
-   "id": "d7394c5173"
-  },
-  {
    "value": "71.28 millones",
-   "label": "líneas 5G en Brasil a septiembre de 2026",
+   "label": "5G mobile lines in Brazil by Sept 2026",
    "id": "ecd91d2cf0"
   },
   {
-   "value": "R$ 127,1 bi",
-   "label": "investimentos projetados em transmissão",
-   "id": "b830b07a25"
+   "value": "R$ 184,5 milhões",
+   "label": "Funttel contract with Finep",
+   "id": "1090b49289"
   },
   {
-   "value": "R$ 2,1 bilhões",
-   "label": "venda de ações da ISA Energia pela Axia",
-   "id": "bf72aa42b4"
+   "value": "R$ 147 bi",
+   "label": "possible transmission investment in Brazil",
+   "id": "af64439fa3"
+  },
+  {
+   "value": "€11.1 million",
+   "label": "EU grant for Medusa cable extension",
+   "id": "43d7d8b18d"
   }
  ],
  "items": [
+  {
+   "id": "2d1827da72",
+   "src": "DatacenterDynamics",
+   "lang": "EN",
+   "sec": "dc",
+   "region": "GLOBAL",
+   "title": "AI data center developer Lian plans $500m IPO in London, UK",
+   "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+   "ts": 1795932042,
+   "summary": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
+   "img": "https://media.datacenterdynamics.com/media/images/polar_DC.2e16d0ba.fill-750x500.png"
+  },
+  {
+   "id": "f411ba12a8",
+   "src": "Financial Times",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+   "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+   "ts": 1795928411,
+   "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1ad54b43-bb17-45ae-8dab-b412a6794b4c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+  },
+  {
+   "id": "0785ed43e9",
+   "src": "Cinco Días",
+   "lang": "ES",
+   "sec": "business",
+   "region": "GLOBAL",
+   "title": "Los bonos de los gigantes tecnológicos, más rentabilidad y un riesgo que cala en todo el mercado",
+   "link": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/los-bonos-de-los-gigantes-tecnologicos-mas-rentabilidad-y-un-riesgo-que-cala-en-todo-el-mercado.html",
+   "ts": 1795926600,
+   "summary": "La deuda que emiten los hiperescaladores paga más que el Tesoro de EE UU y a plazos muy largos. Es menos volátil que las acciones, aunque los diferenciales se amplían en paralelo al castigo en Bolsa",
+   "img": "https://imagenes.elpais.com/resizer/v2/5Z6IEEZSWJFR7CVUXIVCVOLAWU.jpg?auth=addc338536d4631edfe01873ddf4b7457e3221b90c598021dd9d13f995747920"
+  },
+  {
+   "id": "94031a80a6",
+   "src": "The New York Times",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "Looking for the Formula to Stop an Apocalypse",
+   "link": "https://www.nytimes.com/2026/11/22/magazine/looking-for-the-formula-to-stop-an-apocalypse.html",
+   "ts": 1795924184,
+   "summary": "Mike Winer and his colleagues are trying to build a mathematical safeguard to keep A.I. under human control. They fear they are running out of time.",
+   "img": "https://static01.nyt.com/images/2026/11/22/multimedia/22AI-Safety-promo/22AI-Safety-promo-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "7bceaa832e",
+   "src": "TechCrunch",
+   "lang": "EN",
+   "sec": "telecom",
+   "region": "GLOBAL",
+   "title": "Iran reportedly used Starlink in military operations against U.S.",
+   "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "ts": 1795904881,
+   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+   "img": null
+  },
+  {
+   "id": "82207b1291",
+   "src": "TechCrunch",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "ts": 1795898700,
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "img": null
+  },
+  {
+   "id": "0dedcdad53",
+   "src": "DatacenterDynamics",
+   "lang": "EN",
+   "sec": "dc",
+   "region": "GLOBAL",
+   "title": "Construction begins on AI data center for Leipzig University, Germany",
+   "link": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+   "ts": 1795888842,
+   "summary": "Facility being constructed at Alte Messe",
+   "img": "https://media.datacenterdynamics.com/media/images/newsimage430565.2e16d0ba.fill-750x500.jpg"
+  },
+  {
+   "id": "5abb7c7837",
+   "src": "TechCrunch",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "ts": 1795888007,
+   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "img": null
+  },
+  {
+   "id": "7f913ff863",
+   "src": "DatacenterDynamics",
+   "lang": "EN",
+   "sec": "dc",
+   "region": "GLOBAL",
+   "title": "Federal state of Vienna, Austria, publishes new data center strategy",
+   "link": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
+   "ts": 1795867247,
+   "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
+   "img": "https://media.datacenterdynamics.com/media/images/GettyImages-1627052244.2e16d0ba.fill-750x500.jpg"
+  },
+  {
+   "id": "af0c8c5c9e",
+   "src": "DatacenterDynamics",
+   "lang": "EN",
+   "sec": "dc",
+   "region": "GLOBAL",
+   "title": "Spain's NxN acquires hosting and services firm Occentus Networks",
+   "link": "https://www.datacenterdynamics.com/en/news/spains-nxn-acquires-hosting-and-services-firm-occentus-networks/",
+   "ts": 1795852829,
+   "summary": "Acquisition brings in ten professionals, including founders Lucía Mundina and Daniel Rodríguez",
+   "img": "https://media.datacenterdynamics.com/media/images/NxN_Madrid.2e16d0ba.fill-750x500.jpg"
+  },
+  {
+   "id": "43d7d8b18d",
+   "src": "Submarine Networks",
+   "lang": "EN",
+   "sec": "telecom",
+   "region": "GLOBAL",
+   "title": "EU Grants €11.1 Million for Medusa Submarine Cable Extension to Jordan",
+   "link": "https://www.submarinenetworks.com/en/systems/asia-europe-africa/medusa/eu-grants-%E2%82%AC11-1-million-for-medusa-submarine-cable-extension-to-jordan",
+   "ts": 1795842828,
+   "summary": "EU Global Gateway Medusa Submarine Cable €11.1M EU Grant AFR-IX Telecom & NaiTel Aqaba Digital Hub On November 19, 2026, the European Union (EU) and the European Investment Bank (EIB) announced an €11.1 million (approx. US$12.1–$12.2 million) grant to extend the Medusa Submarine Cable System from Egypt to Jordan. Operating under the EU’s Global Gateway strategy and the Pact for the Mediterranean ,",
+   "img": null
+  },
+  {
+   "id": "8bd4699a6a",
+   "src": "Cinco Días",
+   "lang": "ES",
+   "sec": "business",
+   "region": "GLOBAL",
+   "title": "La crisis de Nvidia deja en ‘shock’ a la industria tecnológica global bajo la sombra de una grave crisis financiera",
+   "link": "https://elpais.com/economia/2026-11-28/la-crisis-de-nvidia-deja-en-shock-a-la-industria-tecnologica-global-bajo-la-sombra-de-una-grave-crisis-financiera.html",
+   "ts": 1795841100,
+   "summary": "Las compañías de chips acumulan un duro castigo en Bolsa en las últimas semanas. La incertidumbre sobre la IA penaliza a Anthropic y OpenAI y dispara los costes de financiación de Oracle y SoftBank",
+   "img": "https://imagenes.elpais.com/resizer/v2/VGCAHZ5IJBNIJK7P2MFN7POSVM.jpg?auth=25b7119b6c71199ae74938b187790f0973bc636fa2f77944f6a6715aaf9d9275"
+  },
+  {
+   "id": "c81370a812",
+   "src": "DPL News",
+   "lang": "ES",
+   "sec": "tech",
+   "region": "LATAM",
+   "title": "Inteligencia Artificial salva a economía y es el pilar exportador de México: Franklin Templeton",
+   "link": "https://dplnews.com/inteligencia-artificial-salva-economia-pilar-exportador-mexico-franklin-templeton/",
+   "ts": 1795830157,
+   "summary": "“La Inteligencia Artificial (IA) está ayudando a la economía mexicana y, particularmente, al sector exportador”, expuso Ramsé Gutiérrez, codirector de Inversiones de Franklin Templeton, quien detalló que el 74% del aumento de las exportaciones mexicanas se explica por el equipo de cómputo y advirtió que, de no haber habido la explosión del 130% en 2025, […]",
+   "img": "https://dplnews.com/wp-content/uploads/2026/11/dplnewsRamseGutierrezFranklinTempleton_rp27112026-scaled.jpg"
+  },
   {
    "id": "1a17dda5b2",
    "src": "Teletime",
@@ -61,6 +224,66 @@
    "ts": 1795818919,
    "summary": "Agência também altera perspectiva de negativa para estável, citando aumento da margem EBITDA, redução da alavancagem e reforço dos controles internos da operadora The post S&P eleva rating da Giga+ para brA após melhora operacional appeared first on IPNews - O Portal da Conectividade .",
    "img": null
+  },
+  {
+   "id": "e099dd595a",
+   "src": "Convergência Digital",
+   "lang": "PT",
+   "sec": "telecom",
+   "region": "BR",
+   "title": "Prodesp restabelece fibra óptica e retoma Poupatempo e outros serviços públicos",
+   "link": "https://convergenciadigital.com.br/governo/prodesp-restabelece-fibra-optica-e-retoma-poupatempo-e-outros-servicos-publicos/",
+   "ts": 1795818638,
+   "summary": "Rompimento da fibra óptica foi causado porr terceiros na região de Taboão da Serra, em São Paulo.",
+   "img": null
+  },
+  {
+   "id": "6fbda92efb",
+   "src": "Teletime",
+   "lang": "PT",
+   "sec": "telecom",
+   "region": "BR",
+   "title": "Projetos avançam na reta final do ano Legislativo",
+   "link": "https://teletime.com.br/27/11/2026/projetos-avancam-na-reta-final-do-ano-legislativo/",
+   "ts": 1795818503,
+   "summary": "Direitos do consumidor, crimes cibernéticos, acessibilidade, bloqueio de IMEI, banda larga universal, Fust, data centers, computação em nuvem, cibersegurança, SVA e fiação em debate na Câmara e Senado. Câmara de SP cobra operadoras com dívidas",
+   "img": "https://teletime.com.br/wp-content/uploads/2026/07/Copia-de-Design-sem-nome-2-534x462.webp"
+  },
+  {
+   "id": "6b8b132509",
+   "src": "Teletime",
+   "lang": "PT",
+   "sec": "telecom",
+   "region": "BR",
+   "title": "Veja no Boletim TELETIME: politização das agências; 850 MHz; e postes",
+   "link": "https://teletime.com.br/27/11/2026/teletime-agencias-postes/",
+   "ts": 1795816782,
+   "summary": "Na edição de 27 de novembro do Boletim TELETIME, você vai entender a polêmica por trás do PL que abre caminho para indicar candidatos derrotados a agências reguladoras. Veja também a notícia de que o edital dos 850 MHz deve voltar ao conselho só em fevereiro de 2027",
+   "img": "https://www.youtube.com/embed/a0TXYxnYzu4"
+  },
+  {
+   "id": "ff7f7df6be",
+   "src": "TI Inside",
+   "lang": "PT",
+   "sec": "tech",
+   "region": "BR",
+   "title": "Grupo criminoso brasileiro reúne 84 mil contatos de WhatsApp e milhares de cartões vazados para aplicar golpes",
+   "link": "https://tiinside.com.br/27/11/2026/grupo-criminoso-brasileiro-reune-84-mil-contatos-de-whatsapp-e-milhares-de-cartoes-vazados-para-aplicar-golpes/",
+   "ts": 1795816483,
+   "summary": "Uma investigação da ZenoX, empresa brasileira de inteligência de ameaças, revelou uma operação criminosa com quase 84 mil contatos de WhatsApp destinados a fraudes bancárias e mais de 5,7 mil registros em um sistema de consulta de cartões vazados. A estrutura é operada pelo Plump Spider, grupo de cibercriminosos brasileiros que utiliza senhas roubadas e informações financeiras para preparar ataque",
+   "img": "https://tiinside.com.br/wp-content/uploads/2026/11/hacker-arriving-secret-base-with-laptop-ready-start-programming-viruses.jpg"
+  },
+  {
+   "id": "e80b6370f8",
+   "src": "Teletime",
+   "lang": "PT",
+   "sec": "telecom",
+   "region": "BR",
+   "title": "A evolução do combate à pirataria audiovisual no Brasil e a proteção das redes de telecomunicações",
+   "link": "https://teletime.com.br/27/11/2026/a-evolucao-do-combate-a-pirataria-audiovisual-no-brasil-e-a-protecao-das-redes-de-telecomunicacoes/",
+   "ts": 1795816320,
+   "summary": "A experiência brasileira mostra que enfrentar serviços ilegais de IPTV e streaming exige coordenação permanente, inteligência técnica e respostas na velocidade da internet",
+   "img": "https://teletime.com.br/wp-content/uploads/2026/11/Copia-de-Design-sem-nome-4-534x462.webp"
   },
   {
    "id": "1090b49289",
@@ -111,208 +334,28 @@
    "img": "https://uploads.eixos.com.br/2026/08/Linhas-de-transmissao-de-energia-conectadas-a-hidreletrica-de-Itaipu-Foto-Caio-Coronel-Itaipu-Binacional-e1786397710128.webp"
   },
   {
-   "id": "ecd91d2cf0",
-   "src": "DPL News",
-   "lang": "ES",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "Digital Metrics | Una de cada cuatro líneas móviles en Brasil es 5G",
-   "link": "https://dplnews.com/una-de-cuatro-lineas-moviles-es-5g-brasil/",
-   "ts": 1795811220,
-   "summary": "A septiembre de 2026, había 71.28 millones de líneas móviles 5G en Brasil. La cifra es 33% superior a lo informado un año atrás y representa el 25.3% del total de líneas registradas por la Agencia Nacional de Telecomunicaciones (Anatel). El 4G se mantiene como tecnología dominante mientras que 3G y 2G perdieron peso en […]",
-   "img": "https://dplnews.com/wp-content/uploads/2026/11/261126.png"
-  },
-  {
-   "id": "3d07e38332",
-   "src": "DCD Brasil",
+   "id": "0cc9d53b17",
+   "src": "eixos",
    "lang": "PT",
    "sec": "dc",
    "region": "BR",
-   "title": "México prevê investimento de 20,6 bilhões de dólares para expandir seus data centers",
-   "link": "https://www.datacenterdynamics.com/br/not%C3%ADcias/mexico-preve-20-600-milhoes-de-dolares-para-expandir-os-seus-centros-de-dados/",
-   "ts": 1795808400,
-   "summary": "MEXDC estima a capacidade instalada do país em 279 MW, com outros 205 MW em construção e mais de 1.730 MW anunciados para os próximos cinco anos",
-   "img": "https://media.datacenterdynamics.com/media/images/Asamblea_2026_MEXDC.2e16d0ba.fill-750x500.jpg"
+   "title": "Reta final dos leilões de baterias, fósseis no TCU e o primeiro de muitos Super El Niños",
+   "link": "https://eixos.com.br/newsletters/dialogos-da-transicao/reta-final-dos-leiloes-de-baterias-fosseis-no-tcu-e-o-primeiro-de-muitos-super-el-ninos/",
+   "ts": 1795814064,
+   "summary": "Na retrospectiva semanal: as disputas que assombram o primeiro LRCAP de baterias, custo dos fósseis no TCU e os desafios de lidar com eventos climáticos extremos O post Reta final dos leilões de baterias, fósseis no TCU e o primeiro de muitos Super El Niños apareceu primeiro em eixos .",
+   "img": "https://uploads.eixos.com.br/2026/06/WhatsApp-Image-2026-06-15-at-15.09.09-1-e1781625596228.jpeg"
   },
   {
-   "id": "b3ee702f11",
-   "src": "IPNews",
-   "lang": "PT",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "Governo abre crédito de R$ 250 milhões para expansão da banda larga",
-   "link": "https://ipnews.com.br/governo-abre-credito-de-r-250-milhoes-para-expansao-da-banda-larga/",
-   "ts": 1795804765,
-   "summary": "Recursos do BID serão destinados a linhas de crédito para pequenos provedores que atendem municípios com até 30 mil habitantes; iniciativa tem potencial para alcançar 4.436 cidades e beneficiar 46 milhões de pessoas The post Governo abre crédito de R$ 250 milhões para expansão da banda larga appeared first on IPNews - O Portal da Conectividade .",
-   "img": null
-  },
-  {
-   "id": "90d1f83779",
-   "src": "TeleSíntese",
-   "lang": "PT",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "Senado acelera projeto que acaba com quarentena política para diretores da Anatel",
-   "link": "https://telesintese.com.br/senado-acelera-projeto-que-acaba-com-quarentena-politica-para-diretores-da-anatel/",
-   "ts": 1795804638,
-   "summary": "Substitutivo de Eliziane Gama elimina restrição de 36 meses para posse de dirigentes das agências reguladoras e preserva a Lei das Estatais. O post Senado acelera projeto que acaba com quarentena política para diretores da Anatel apareceu primeiro em TeleSíntese .",
-   "img": "https://telesintese.com.br/wp-content/uploads/2024/11/esplanada_imagem_aerea_foto_geraldo_magela_agencia_senado_4.jpg"
-  },
-  {
-   "id": "547ce19322",
-   "src": "IPNews",
-   "lang": "PT",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "Brasil TecPar conclui aquisição da Ligga e reforça presença no Paraná",
-   "link": "https://ipnews.com.br/brasil-tecpar-conclui-aquisicao-da-ligga-e-reforca-presenca-no-parana/",
-   "ts": 1795804256,
-   "summary": "Operadora paranaense mantém marca e serviços após integração à evo, que passa a incorporar sua infraestrutura e carteira de clientes The post Brasil TecPar conclui aquisição da Ligga e reforça presença no Paraná appeared first on IPNews - O Portal da Conectividade .",
-   "img": null
-  },
-  {
-   "id": "f461c771f1",
+   "id": "3728f18cce",
    "src": "TeleSemana",
    "lang": "ES",
    "sec": "telecom",
    "region": "LATAM",
-   "title": "China Unicom completa una evaluación en red comercial de la gestión autónoma de fallas del núcleo",
-   "link": "https://www.telesemana.com/blog/2026/11/27/china-unicom-completa-una-evaluacion-en-red-comercial-de-la-gestion-autonoma-de-fallas-del-nucleo/",
-   "ts": 1795804106,
-   "summary": "China Unicom informó que completó una evaluación de la gestión autónoma de fallas sobre su red central en operación. La prueba fue realizada por la Academia China de Tecnología de la Información y las Comunicaciones (CAICT) y posteriormente validada por TM Forum, según el comunicado de la operadora. El ejercicio utilizó el estándar TS1523B, desarrollado por ambas organizaciones para evaluar funcio",
+   "title": "Espectro y data centers: la nueva carrera por conquistar el espacio",
+   "link": "https://www.telesemana.com/blog/2026/11/27/espectro-y-data-centers-la-nueva-carrera-por-conquistar-el-espacio/",
+   "ts": 1795811659,
+   "summary": "¿Espectro y data centers en el cielo? La ciencia ficción no es romántica. ¿Desde cuándo el cielo dejó de ser espacio para estrellas fugaces y una luna que inspira serenatas, para pasar a convertirse en escenario de data centers y espectro radioeléctrico? ¿Qué está pasando? ¿Acaso es tan necesario? No es que nos volvamos del lado de los astrónomos. Solo queremos entender qué rol pueden tomar las co",
    "img": null
-  },
-  {
-   "id": "241496ebdf",
-   "src": "TeleSemana",
-   "lang": "ES",
-   "sec": "telecom",
-   "region": "LATAM",
-   "title": "Elisa y Drei activan roaming comercial 5G SA entre Finlandia y Austria",
-   "link": "https://www.telesemana.com/blog/2026/11/27/elisa-y-drei-activan-roaming-comercial-5g-sa-entre-finlandia-y-austria/",
-   "ts": 1795803979,
-   "summary": "Elisa y Hutchison Drei Austria anunciaron la activación de una conexión comercial de roaming 5G SA entre Finlandia y Austria, apoyada en la plataforma de interconexión de BICS, compañía de Proximus Global. Las empresas describen el servicio como el primero de este tipo en Europa y afirman que ya opera comercialmente, después de una etapa previa de interoperabilidad. En la práctica, los clientes y ",
-   "img": null
-  },
-  {
-   "id": "e00e2192ae",
-   "src": "Bloomberg",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "GLOBAL",
-   "title": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-27/verizon-in-talks-to-buy-fidium-in-6-billion-deal-ft-says",
-   "ts": 1795803177,
-   "summary": "Verizon Communications Inc. is in talks to buy the broadband operator Fidium in a $6 billion deal, the Financial Times reported, a move that would expand its network and allow the mobile giant to target more internet service subscribers across the US.",
-   "img": null
-  },
-  {
-   "id": "a6ae9016fa",
-   "src": "DPL News",
-   "lang": "ES",
-   "sec": "telecom",
-   "region": "LATAM",
-   "title": "Tigo obtiene los reconocimientos de Ookla a la red fija y móvil 5G más rápidas de Colombia",
-   "link": "https://dplnews.com/tigo-obtiene-los-reconocimientos-de-ookla-a-la-red-fija-y-movil-5g-mas-rapidas-de-colombia/",
-   "ts": 1795802580,
-   "summary": "Tigo fue reconocido por Ookla como el operador con la red móvil 5G y la red fija más rápidas de Colombia durante el primer semestre de 2026, de acuerdo con los resultados de Speedtest Awards, que evaluaron el desempeño de los servicios de conectividad en el país. En la categoría de red móvil 5G, Tigo […]",
-   "img": "https://dplnews.com/wp-content/uploads/2026/11/dplnews_tigo-col-ookla_271126sd.png"
-  },
-  {
-   "id": "21b9906f03",
-   "src": "DPL News",
-   "lang": "ES",
-   "sec": "telecom",
-   "region": "LATAM",
-   "title": "Perú aprueba nuevo régimen de renovación de concesiones de telecomunicaciones",
-   "link": "https://dplnews.com/peru-aprueba-nuevo-regimen-renovacion-concesiones-telecomunicaciones/",
-   "ts": 1795800628,
-   "summary": "El nuevo régimen de renovación de concesiones contempla dos modalidades: regular y simplificada, y apunta a promover el despliegue de infraestructura y la modernización de redes de telecomunicaciones, especialmente en zonas rurales y de preferente interés social.",
-   "img": "https://dplnews.com/wp-content/uploads/2026/11/dplnewsMTC_rp27112026.jpg"
-  },
-  {
-   "id": "24856cc240",
-   "src": "Cinco Días",
-   "lang": "ES",
-   "sec": "business",
-   "region": "GLOBAL",
-   "title": "La alemana SAP planea 10.000 despidos, el 9% de su plantilla, para adaptar sus operaciones a la IA",
-   "link": "https://cincodias.elpais.com/companias/2026-11-27/la-alemana-sap-planea-10000-despidos-el-9-de-su-plantilla-para-adaptar-sus-operaciones-a-la-ia.html",
-   "ts": 1795798669,
-   "summary": "La compañía de software más valiosa de Europa solicita a todos los departamentos que identifiquen áreas susceptibles de recortes",
-   "img": "https://imagenes.elpais.com/resizer/v2/L2TZHRGJTJJIBEXNP64CICGHHA.jpg?auth=4f18e55e54b76e0073c1519f0adfa43f3492074c0dd6622850cbe7b34df93404"
-  },
-  {
-   "id": "d8ef777278",
-   "src": "Convergência Digital",
-   "lang": "PT",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "TCU vai contratar até cinco provedores de nuvem pública para conectar data centers",
-   "link": "https://convergenciadigital.com.br/governo/tcu-vai-contratar-ate-cinco-provedores-de-nuvem-publica-para-conectar-data-centers/",
-   "ts": 1795794927,
-   "summary": "Contratação prevê conexões privadas com até cinco data centers de provedores de computação em nuvem, pelo período de 30 meses. Não há referência a valores de contratação.",
-   "img": null
-  },
-  {
-   "id": "4dabad42ab",
-   "src": "DPL News",
-   "lang": "ES",
-   "sec": "telecom",
-   "region": "LATAM",
-   "title": "Chile | Reporte Subtel: Claro lidera en portabilidad móvil y suma más de 315 mil portaciones netas en 2026",
-   "link": "https://dplnews.com/chile-reporte-subtel-claro-lidera-en-portabilidad-movil-y-suma-mas-de-315-mil-portaciones-netas-en-2026/",
-   "ts": 1795794300,
-   "summary": "biobiochile.cl La Subsecretaría de Telecomunicaciones (Subtel), lanzó recientemente su último Reporte Mensual de Portabilidad, donde periódicamente revelan las preferencias de los usuarios en este área. De acuerdo con el informe, Claro ha mantenido liderazgo en la industria móvil, con 315.197 portaciones netas entre enero y septiembre de este año, liderando durante 26 meses. Lee más.",
-   "img": "https://dplnews.com/wp-content/uploads/2026/09/Claro-Plaza-Norte-foto-1.JPG-1-scaled-e1789060112162.jpeg"
-  },
-  {
-   "id": "a2de1b93f9",
-   "src": "Light Reading",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "GLOBAL",
-   "title": "South Korea wraps up nationwide 5G SA deployment, eyes tiered service plans",
-   "link": "https://www.lightreading.com/5g/south-korea-wraps-up-nationwide-5g-sa-deployment-eyes-tiered-service-plans",
-   "ts": 1795782121,
-   "summary": "South Korean carriers SKT, KT and LG Uplus are expected to redesign their consumer mobile packages as the country completes its transition to 5G SA networks.",
-   "img": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltfa175fd84aa00ceb/6868e16be47565c3554bfcdf/South_Korea_flag_blowing_in_the_wind.jpeg?width=720&quality=80&disable=upscale"
-  },
-  {
-   "id": "440a596a64",
-   "src": "Bloomberg",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "Nvidia Blackwell Tech Used at China Site Tied to Alice Huang",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-   "ts": 1795779946,
-   "summary": "A pair of Chinese firms installed Nvidia Corp.’s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of a controversy surrounding the US chipmaker.",
-   "img": null
-  },
-  {
-   "id": "75862c30a9",
-   "src": "DCD en español",
-   "lang": "ES",
-   "sec": "dc",
-   "region": "LATAM",
-   "title": "NxN compra Occentus y amplía sus servicios para centros de datos",
-   "link": "https://www.datacenterdynamics.com/es/noticias/nxn-compra-occentus-y-ampl%C3%ADa-sus-servicios-para-centros-de-datos/",
-   "ts": 1795778108,
-   "summary": "La adquisición incorpora a diez profesionales, entre ellos los fundadores de Occentus, Lucía Mundina y Daniel Rodríguez.",
-   "img": "https://media.datacenterdynamics.com/media/images/NxN_Madrid.2e16d0ba.fill-750x500.jpg"
-  },
-  {
-   "id": "73ba92bcaf",
-   "src": "The New York Times",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
-   "link": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
-   "ts": 1795747541,
-   "summary": "The shipping halt, which hit four countries, follows a new U.S. rule that would require licenses for companies in the countries to buy advanced A.I. chips.",
-   "img": "https://static01.nyt.com/images/2026/11/26/multimedia/26nvidia-SEAsia-wvmq/26nvidia-SEAsia-wvmq-mediumSquareAt3X.jpg"
   }
  ]
 }
