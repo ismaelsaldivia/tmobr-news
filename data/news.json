@@ -1,60 +1,113 @@
 {
- "updated_utc": "2026-12-05T08:19:06Z",
- "edition": "05:19",
+ "updated_utc": "2026-12-06T08:22:44Z",
+ "edition": "05:22",
  "curated": true,
- "chart": {
-  "title": "Leilão de baterias contrata 824 MW e R$ 5,5 bi em investimentos no segundo dia",
-  "value": "R$ 5,5 bilhões",
-  "total": "824 MW",
-  "value_label": "investimento total",
-  "total_label": "potência contratada",
-  "id": "a2b3611e0a"
- },
+ "chart": null,
  "numbers": [
   {
-   "value": "R$ 20,4 bilhões",
-   "label": "investimentos previstos nos primeiros leilões de baterias",
-   "id": "1a5e420f73"
+   "value": "20",
+   "label": "grupos vencedores nos primeiros leilões de baterias",
+   "id": "eb7372df70"
   },
   {
-   "value": "54 MW",
-   "label": "capacidade NextStream na transmissão em Tamboré",
-   "id": "6f97349714"
+   "value": "60%",
+   "label": "empresas inspecionadas com problemas em dados de IA",
+   "id": "faf7f86642"
   },
   {
-   "value": "87%",
-   "label": "queda em acessos a plataformas piratas monitoradas",
-   "id": "80b159aedc"
+   "value": "370 GW",
+   "label": "capacidade instalada do SIN até 2036",
+   "id": "7ab04400da"
   },
   {
-   "value": "US$1.200 millones",
-   "label": "préstamo para data center ByteDance en Brasil",
-   "id": "eb85ae3f19"
+   "value": "3 GW",
+   "label": "contratados nos leilões de baterias da semana",
+   "id": "29e36161fc"
   }
  ],
  "items": [
   {
-   "id": "2d8b867ae0",
+   "id": "faf7f86642",
    "src": "Bloomberg",
    "lang": "EN",
-   "sec": "business",
+   "sec": "tech",
    "region": "GLOBAL",
-   "title": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
-   "ts": 1796457968,
-   "summary": "Hon Hai Precision Industry Co.’s monthly sales rose 49% from a year earlier, signaling that demand from the global artificial intelligence infrastructure buildout remained strong.",
+   "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
+   "ts": 1796535314,
+   "summary": "More than 60% of companies inspected by Chinese police had issues with the sourcing, labeling or use of artificial intelligence training data, exposing compliance gaps in the country’s AI industry.",
    "img": null
   },
   {
-   "id": "a67d3f3af1",
+   "id": "120d40664a",
+   "src": "Financial Times",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "Chipmakers seek to reduce dependence on Nvidia",
+   "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+   "ts": 1796533206,
+   "summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb0520ae2-9052-4230-9a93-7193d044a870.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+  },
+  {
+   "id": "d2528a7ffd",
+   "src": "Cinco Días",
+   "lang": "ES",
+   "sec": "dc",
+   "region": "GLOBAL",
+   "title": "Grecia: transición exprés del carbón al sol",
+   "link": "https://elpais.com/economia/negocios/2026-12-06/grecia-una-transicion-expres-del-carbon-al-sol.html",
+   "ts": 1796531400,
+   "summary": "La fuente más contaminante de electricidad está a punto de pasar a la historia en el país mediterráneo, que hasta hace poco más de una década dependía en gran medida del lignito. Las renovables cubrirán el 80% de la demanda en 2030",
+   "img": "https://imagenes.elpais.com/resizer/v2/NDDJ7ZA3N5C67HBIDRMRJVK2EE.JPG?auth=02f2b99c1ff799b1e44deda311f8458c79c00a7f13dfee8a142181c85d8159ff"
+  },
+  {
+   "id": "d73fc03f5d",
    "src": "Bloomberg",
    "lang": "EN",
    "sec": "business",
    "region": "GLOBAL",
-   "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
-   "ts": 1796455530,
-   "summary": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reached China despite American export restrictions.",
+   "title": "Standard Chartered Suffers Widespread Digital Banking Outage",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage",
+   "ts": 1796522230,
+   "summary": "Standard Chartered Plc’s digital banking services suffered outages at the weekend affecting customers across Asia and Africa, with one regulator saying the lender suspended some services after implementing new cybersecurity measures.",
+   "img": null
+  },
+  {
+   "id": "aa094c6772",
+   "src": "The Verge",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "ts": 1796500172,
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  {
+   "id": "7755d50a48",
+   "src": "Bloomberg",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+   "ts": 1796492302,
+   "summary": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards.",
+   "img": null
+  },
+  {
+   "id": "e3090b11ad",
+   "src": "Bloomberg",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+   "ts": 1796491660,
+   "summary": "The Federal Bureau of Investigation warned that hackers are increasingly using artificial intelligence to conduct cyberattacks against US government agencies and private companies, allowing them to probe computer systems and steal data at speeds that would be difficult for human operators to match.",
    "img": null
   },
   {
@@ -70,58 +123,34 @@
    "img": "https://media.datacenterdynamics.com/media/images/money_dollar_bills_benjamin_frankl.2e16d0ba.fill-750x500_Py4epB0.jpg"
   },
   {
-   "id": "6fafef463a",
-   "src": "Financial Times",
+   "id": "d6e9d63160",
+   "src": "Cinco Días",
+   "lang": "ES",
+   "sec": "business",
+   "region": "GLOBAL",
+   "title": "La IA amenaza los cimientos de bitcoin y plantea un riesgo existencial para la criptomoneda",
+   "link": "https://cincodias.elpais.com/criptoactivos/2026-12-05/la-ia-amenaza-los-cimientos-de-bitcoin-y-plantea-un-riesgo-existencial-para-la-criptomoneda.html",
+   "ts": 1796445001,
+   "summary": "La naturaleza descentralizada del activo expone billones de dólares en bitcoin al robo o hackeo",
+   "img": "https://imagenes.elpais.com/resizer/v2/XCBXU7YHNNFLLBFC3DQYHWMU5M.jpg?auth=711cdb91e6a5e51a927fc9f298692d2f06e801e17835ee069bbf5ab4096738d9"
+  },
+  {
+   "id": "dde2fffd59",
+   "src": "TechCrunch",
    "lang": "EN",
    "sec": "business",
    "region": "GLOBAL",
-   "title": "Jensen Huang’s closed-door House testimony: five takeaways",
-   "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
-   "ts": 1796444322,
-   "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5e7c3cd9-1178-4f96-8843-d0a292670c7e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-  },
-  {
-   "id": "d62d9dbe57",
-   "src": "The New York Times",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-   "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-   "ts": 1796441861,
-   "summary": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
-   "img": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-transcript-cjqh/02biz-jensen-transcript-cjqh-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "b60826091a",
-   "src": "TechCrunch",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "ts": 1796434148,
-   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "ts": 1796429687,
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
    "img": null
-  },
-  {
-   "id": "7a60c726d0",
-   "src": "The New York Times",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
-   "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
-   "ts": 1796432312,
-   "summary": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
-   "img": "https://static01.nyt.com/images/2026/12/05/multimedia/00biz-nvidia-future-1-tcgb/00biz-nvidia-future-1-tcgb-mediumSquareAt3X-v2.jpg"
   },
   {
    "id": "14b6680003",
    "src": "DPL News",
    "lang": "ES",
-   "sec": "telecom",
+   "sec": "tech",
    "region": "LATAM",
    "title": "HPE refuerza sus redes y cómputo para IA Agéntica junto a Nvidia y AMD",
    "link": "https://dplnews.com/hpe-refuerza-redes-computo-para-ia-agentica/",
@@ -157,7 +186,7 @@
    "id": "a28e0625c1",
    "src": "DPL News",
    "lang": "ES",
-   "sec": "tech",
+   "sec": "telecom",
    "region": "LATAM",
    "title": "TSMC amplía inversión para construir su mayor planta fuera de Taiwán",
    "link": "https://dplnews.com/tsmc-amplia-inversion-mayor-planta-fuera-de-taiwan/",
@@ -176,18 +205,6 @@
    "ts": 1796425490,
    "summary": "Para Erik Ekudden, CTO da companhia, a evolução da rede tradicional para o formato de inteligente fabric está em curso e será significante para a sociedade",
    "img": "https://www.mobiletime.com.br/wp-content/uploads/2026/12/erik-e-2-300x200.jpg"
-  },
-  {
-   "id": "558c594cb6",
-   "src": "The Verge",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-   "ts": 1796425048,
-   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
   },
   {
    "id": "b04c4428a0",
@@ -214,18 +231,6 @@
    "img": "https://dplnews.com/wp-content/uploads/2023/08/dplnews-telecombrasil_mf010823.jpg"
   },
   {
-   "id": "ff9fddec6c",
-   "src": "Mobile Time",
-   "lang": "PT",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "Cubo Educação pretende acelerar startups de tecnologia educacional",
-   "link": "https://www.mobiletime.com.br/noticias/04/12/2026/cubo-educacao-startups/",
-   "ts": 1796424271,
-   "summary": "Iniciativa da Fundação Itaú, Fundação Telefônica Vivo e Cubo Itaú prevê capacitação, mentorias e testes de soluções tecnológicas em contextos reais de ensino",
-   "img": "https://www.mobiletime.com.br/wp-content/uploads/2025/12/pilot-educacao3RDZ-300x169.jpg"
-  },
-  {
    "id": "7138d4d4bd",
    "src": "Teletime",
    "lang": "PT",
@@ -238,10 +243,22 @@
    "img": "https://teletime.com.br/wp-content/uploads/2022/01/keyboard-484573_1920-534x462.jpeg"
   },
   {
+   "id": "b276b38893",
+   "src": "DPL News",
+   "lang": "ES",
+   "sec": "telecom",
+   "region": "LATAM",
+   "title": "La computación cuántica acelera la urgencia de proteger las redes: Nokia",
+   "link": "https://dplnews.com/computacion-cuantica-urgencia-de-proteger-redes-nokia/",
+   "ts": 1796423453,
+   "summary": "La computación cuántica plantea nuevos riesgos para la ciberseguridad de las telecomunicaciones, por lo que Nokia advierte sobre la urgencia de adoptar criptografía poscuántica y preparar las redes.",
+   "img": "https://dplnews.com/wp-content/uploads/2021/07/dplnews_computadorcuantico_vr060721.jpeg"
+  },
+  {
    "id": "eb7372df70",
    "src": "NeoFeed",
    "lang": "PT",
-   "sec": "business",
+   "sec": "dc",
    "region": "BR",
    "title": "Quem são as maiores vencedoras dos primeiros leilões de baterias no Brasil",
    "link": "https://neofeed.com.br/negocios/quem-sao-as-maiores-vencedoras-dos-primeiros-leiloes-de-baterias-no-brasil/",
@@ -262,18 +279,6 @@
    "img": "https://www.mobiletime.com.br/wp-content/uploads/2026/12/Nio_plano-movel-5g-300x225.jpeg"
   },
   {
-   "id": "8fb62318b7",
-   "src": "Financial Times",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-   "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-   "ts": 1796421190,
-   "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
-   "img": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F69379813-e9ae-456d-9a0b-76ad3c318204.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-  },
-  {
    "id": "7eb3f34dab",
    "src": "TI Inside",
    "lang": "PT",
@@ -286,160 +291,64 @@
    "img": "https://tiinside.com.br/wp-content/uploads/2026/12/leonardo-cardoso.jpeg"
   },
   {
-   "id": "7d2ab89a0e",
+   "id": "50ed41c5e8",
+   "src": "Agência iNFRA",
+   "lang": "PT",
+   "sec": "dc",
+   "region": "BR",
+   "title": "Encontro debate resiliência climática e regulação na transmissão",
+   "link": "https://agenciainfra.com/blog/encontro-debate-resiliencia-climatica-e-regulacao-na-transmissao/?utm_source=rss&utm_medium=rss&utm_campaign=encontro-debate-resiliencia-climatica-e-regulacao-na-transmissao",
+   "ts": 1796420316,
+   "summary": "da Agência iNFRA Os desafios operacionais e regulatórios impostos por eventos climáticos extremos à infraestrutura de transmissão de energia no país serão pauta de discussão entre lideranças do setor reunidas em Brasília na próxima segunda-feira (7). O evento “Encontro de Diálogos Regulatórios”, promovido pela ISA Energia, reunirá representantes de instituições públicas, agentes do setor elétrico ",
+   "img": "https://agenciainfra.com/blog/wp-content/uploads/2026/12/Banner-AD1-1800x160-4.png"
+  },
+  {
+   "id": "177f95e625",
+   "src": "Convergência Digital",
+   "lang": "PT",
+   "sec": "telecom",
+   "region": "BR",
+   "title": "Anatel prorroga consulta sobre leilão de 6 GHz até dia 21 de janeiro",
+   "link": "https://convergenciadigital.com.br/internet/anatel-prorroga-consulta-sobre-leilao-de-6-ghz-ate-dia-21-de-janeiro/",
+   "ts": 1796420098,
+   "summary": "Conselho Diretor da Agência concedeu mais 45 dias para contribuições à proposta de edital de licitação da faixa.",
+   "img": null
+  },
+  {
+   "id": "ee90a60fbf",
    "src": "TI Inside",
    "lang": "PT",
    "sec": "tech",
    "region": "BR",
-   "title": "Aplicativo gratuito promete bloquear golpes telefônicos antes de o usuário atender",
-   "link": "https://tiinside.com.br/04/12/2026/aplicativo-gratuito-promete-bloquear-golpes-telefonicos-antes-de-o-usuario-atender/",
-   "ts": 1796420759,
-   "summary": "A DMA (Digital Made Accessible), especializada em soluções de comunicação digital para empresas, lançou o Ozz, aplicativo gratuito de proteção contra golpes telefônicos e chamadas indesejadas. Disponível para Android e iOS, com o nome My Ozz nas lojas de aplicativos, a solução leva ao consumidor tecnologias que, segundo a companhia, já evitaram mais de 500 milhões de tentativas de golpes e estão p",
-   "img": "https://tiinside.com.br/wp-content/uploads/2026/12/Picture1.png"
+   "title": "WatchGuard Red Cell divulga previsões de cibersegurança para 2027",
+   "link": "https://tiinside.com.br/04/12/2026/watchguard-red-cell-divulga-previsoes-de-ciberseguranca-para-2027/",
+   "ts": 1796419890,
+   "summary": "A WatchGuard Technologies anunciou o lançamento de suas Previsões de Cibersegurança para 2027, que revelam as ameaças emergentes, as técnicas de ataque e as transformações tecnológicas que poderão redefinir os riscos cibernéticos no próximo ano. Desenvolvidas pela WatchGuard Red Cell, equipe de pesquisa de ameaças da empresa, as previsões analisam como a inteligência artificial e a evolução das té",
+   "img": "https://tiinside.com.br/wp-content/uploads/2025/03/CISO-Ciberseguranca-adobe-firefly-01.webp"
   },
   {
-   "id": "740fe8f21e",
-   "src": "Revista Electricidad",
-   "lang": "ES",
-   "sec": "dc",
-   "region": "LATAM",
-   "title": "Licitación de Suministro Eléctrico 2026/01 recibe ofertas de 11 empresas para abastecer a clientes regulados",
-   "link": "https://www.revistaei.cl/licitacion-de-suministro-electrico-2026-01-recibe-ofertas-de-11-empresas-para-abastecer-a-clientes-regulados/",
-   "ts": 1796414283,
-   "summary": "El proceso contempla contratos de suministro por 15 años, distribuidos en dos bloques que suman 2.835 GWh anuales, cuyas ofertas económicas se abrirán en enero de 2027. La entrada Licitación de Suministro Eléctrico 2026/01 recibe ofertas de 11 empresas para abastecer a clientes regulados se publicó primero en Revista Electricidad .",
-   "img": null
-  },
-  {
-   "id": "cd888e2070",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
-   "sec": "dc",
-   "region": "GLOBAL",
-   "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
-   "link": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
-   "ts": 1796413176,
-   "summary": "Data center expected to be operational in 2028",
-   "img": "https://media.datacenterdynamics.com/media/images/Northeast_of_Drax_-_geograph.org.u.2e16d0ba.fill-750x500.jpg"
-  },
-  {
-   "id": "2064fd82e7",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
-   "sec": "dc",
-   "region": "GLOBAL",
-   "title": "Microsoft and Adani Group partner on data center in Dholera, India",
-   "link": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india/",
-   "ts": 1796412461,
-   "summary": "Details not yet shared",
-   "img": "https://media.datacenterdynamics.com/media/images/Adani_Chennai.2e16d0ba.fill-750x500.png"
-  },
-  {
-   "id": "6f97349714",
-   "src": "DCD Brasil",
+   "id": "a9eb4a09cc",
+   "src": "Mobile Time",
    "lang": "PT",
-   "sec": "dc",
+   "sec": "telecom",
    "region": "BR",
-   "title": "NextStream garante 54 MW na primeira disputa por acesso à transmissão sob a PNAST",
-   "link": "https://www.datacenterdynamics.com/br/not%C3%ADcias/nextstream-garante-54-mw-na-primeira-disputa-por-acesso-%C3%A0-transmiss%C3%A3o-sob-a-pnast/",
-   "ts": 1796410473,
-   "summary": "Capacidade na Rede Básica, com disponibilidade técnica a partir de 2029, viabiliza o segundo data center da empresa no campus de Tamboré, em Santana de Parnaíba (SP)",
-   "img": "https://media.datacenterdynamics.com/media/images/IC2_NextStream.2e16d0ba.fill-750x500.jpg"
+   "title": "Anatel Protege: teles terão 90 dias para adequação, propõe agência",
+   "link": "https://www.mobiletime.com.br/noticias/04/12/2026/anatel-protege-90-dias/",
+   "ts": 1796419586,
+   "summary": "Serviço permitirá ao cidadão bloquear a habilitação de novas linhas móveis com seu CPF. Expectativa é de que regulamento seja publicado em janeiro",
+   "img": "https://www.mobiletime.com.br/wp-content/uploads/2025/12/pilot-SIMcard1RDZ-300x169.jpg"
   },
   {
-   "id": "70aa84a09c",
-   "src": "TeleSemana",
+   "id": "c069e6c8f5",
+   "src": "DPL News",
    "lang": "ES",
-   "sec": "telecom",
+   "sec": "tech",
    "region": "LATAM",
-   "title": "La resiliencia de las redes requiere más que recuperación ante desastres",
-   "link": "https://www.telesemana.com/blog/2026/12/04/la-resiliencia-de-las-redes-requiere-mas-que-recuperacion-ante-desastres/",
-   "ts": 1796408156,
-   "summary": "Para los operadores móviles, prepararse para las interrupciones de la red ha significado, tradicionalmente, centrarse en la recuperación ante desastres. Cuando falla la infraestructura, ¿qué tan rápido se pueden restablecer los servicios? Los acontecimientos recientes en América Latina y el Caribe han hecho más urgente la necesidad de contar con redes resilientes. En junio de 2026 se registraron s",
-   "img": null
-  },
-  {
-   "id": "9d031ce134",
-   "src": "TeleSemana",
-   "lang": "ES",
-   "sec": "telecom",
-   "region": "LATAM",
-   "title": "Millicom invertirá en un nuevo data center en Chile y sumará 14 en América Latina",
-   "link": "https://www.telesemana.com/blog/2026/12/04/millicom-invertira-en-un-nuevo-data-center-en-chile-y-suma-14-en-america-latina/",
-   "ts": 1796407757,
-   "summary": "Un data center más. Y no cualquiera. Esta semana, y a medida que toma forma la nueva conducción, Millicom anunció que invertirá en un centro de datos en Chile, que estará listo en 2027. Será el número 14 en América Latina. La expectativa es que allí se puedan alojar todos aquellos servicios que demande el cada vez más exigente mercado de empresas. El anuncio fue realizado durante el primer evento ",
-   "img": "http://www.telesemana.com/wp-content/uploads/2024/02/datos-trafico-de-datos-markus-spiske-iar-afB0QQw-unsplash-720x340.jpg"
-  },
-  {
-   "id": "a42fb02c46",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
-   "sec": "dc",
-   "region": "GLOBAL",
-   "title": "Google acquires property for data center project in Rincon, Georgia",
-   "link": "https://www.datacenterdynamics.com/en/news/google-acquires-property-for-data-center-project-in-rincon-georgia/",
-   "ts": 1796407547,
-   "summary": "Joins other Google projects in Georgia",
-   "img": "https://media.datacenterdynamics.com/media/images/Google_Cloud_Building.9907f53b.fill-750x500.jpg"
-  },
-  {
-   "id": "a3c8bb0f31",
-   "src": "DCD Brasil",
-   "lang": "PT",
-   "sec": "dc",
-   "region": "BR",
-   "title": "ByteDance enfrenta obstáculo no financiamento de data center no Ceará após novas regras dos EUA para chips",
-   "link": "https://www.datacenterdynamics.com/br/not%C3%ADcias/bytedance-enfrenta-obst%C3%A1culo-no-financiamento-de-data-center-no-cear%C3%A1-ap%C3%B3s-novas-regras-dos-eua-para-chips/",
-   "ts": 1796407361,
-   "summary": "Bancos reavaliam empréstimo de 1,2 bilhão de dólares para o projeto no Pecém",
-   "img": "https://media.datacenterdynamics.com/media/images/ByteDance.2e16d0ba.fill-750x500.jpg"
-  },
-  {
-   "id": "e435d6070f",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "GLOBAL",
-   "title": "AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal",
-   "link": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/",
-   "ts": 1796407318,
-   "summary": "But for very different reasons",
-   "img": "https://media.datacenterdynamics.com/media/images/GettyImages-1322534651.2e16d0ba.fill-750x500.jpg"
-  },
-  {
-   "id": "c7ff75a7da",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
-   "sec": "dc",
-   "region": "GLOBAL",
-   "title": "Amazon inks 20-year Malaysian solar and storage PPA with Solarvest and Brookfield",
-   "link": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
-   "ts": 1796407246,
-   "summary": "Tied to a 114MWac solar and battery project in Negeri Sembilan, Malaysia",
-   "img": "https://media.datacenterdynamics.com/media/images/GettyImages-2251790646.2e16d0ba.fill-750x500.jpg"
-  },
-  {
-   "id": "b130620794",
-   "src": "Light Reading",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "GLOBAL",
-   "title": "Kenneth Frank appointed chair of American Tower",
-   "link": "https://www.lightreading.com/5g/kenneth-frank-appointed-chair-of-american-tower",
-   "ts": 1796395457,
-   "summary": "Kenneth Frank has been tapped as board chairman for American Tower, replacing Pamela Reeve, who won't stand for reelection. Frank joined the company board in 2021. #pressrelease",
-   "img": null
-  },
-  {
-   "id": "ff04ec5316",
-   "src": "Light Reading",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "GLOBAL",
-   "title": "Cable One preps for bankruptcy as Mega Broadband fight drags on – report",
-   "link": "https://www.lightreading.com/finance/cable-one-preps-for-bankruptcy-as-mega-broadband-fight-drags-on-report",
-   "ts": 1796392800,
-   "summary": "Cable One has reportedly reached out to law firms as its Mega Broadband deal remains tied up in a court battle with lender CoBank, which argues Cable One is already insolvent.",
-   "img": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blta21f917f7aea3d3e/6a21e8b54a531c8eced02cfc/Cable_One_Sparklight-branded_service_truck.jpg?width=720&quality=80&disable=upscale"
+   "title": "Costa Rica lidera uso de inteligencia artificial en la región, pero enfrenta retos",
+   "link": "https://dplnews.com/costa-rica-lidera-uso-de-inteligencia-artificial-en-la-region-pero-enfrenta-retos/",
+   "ts": 1796418784,
+   "summary": "Revista Summa Costa Rica se posiciona como líder latinoamericano en el uso de inteligencia artificial (IA) generativa, pero el avance de esta tecnología también plantea desafíos para las empresas e instituciones: establecer reglas claras para su utilización, proteger la información y prevenir decisiones que puedan afectar a las personas. Leer más",
+   "img": "https://dplnews.com/wp-content/uploads/2026/05/dplnews_inteligencia-artificial_180526sd.jpeg"
   }
  ]
 }
