@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-19T08:20:15Z",
- "edition": "05:20",
+ "updated_utc": "2026-12-20T08:19:39Z",
+ "edition": "05:19",
  "curated": true,
  "chart": {
   "title": "Startups brasileiras de IA captam R$3,27 bilhões em 2026",
   "value": "R$3,27 bilhões",
   "total": "R$2,85 bilhões",
   "value_label": "captado em 2026",
-  "total_label": "total de 2024 e 2025",
+  "total_label": "soma de 2024 e 2025",
   "id": "945c8fe80e"
  },
  "numbers": [
@@ -17,22 +17,94 @@
    "id": "41147973fc"
   },
   {
-   "value": "R$ 57,14 bilhões",
-   "label": "subsídios na conta de luz em 12 meses",
-   "id": "f282c5e6cf"
+   "value": "41%",
+   "label": "das empresas têm governança formal de IA",
+   "id": "0d10a09fd1"
   },
   {
-   "value": "US$ 8.500 millones",
-   "label": "acuerdo Apple con Micron por memoria",
-   "id": "4c91969a74"
+   "value": "56,9 %",
+   "label": "dos hogares rurales tenía Internet em 2025",
+   "id": "2aa0b47971"
   },
   {
-   "value": "336 mil",
-   "label": "famílias contempladas pela antena digital",
-   "id": "bf8b33ff71"
+   "value": "6,19%",
+   "label": "alta do Brent na semana",
+   "id": "8dee9c0b2a"
   }
  ],
  "items": [
+  {
+   "id": "3aafc7a077",
+   "src": "Cinco Días",
+   "lang": "ES",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+   "link": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+   "ts": 1797741001,
+   "summary": "La información sustraída en los ciberataques a Redsys, Renfe, Agencia Tributaria o LaLiga abre la puerta a futuros intentos de fraude. El usuario, obligado a extremar la precaución ante el riesgo de suplantaciones: “Lo mejor es no hacer nada”",
+   "img": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4"
+  },
+  {
+   "id": "1dbd66ed7d",
+   "src": "Bloomberg",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+   "ts": 1797724047,
+   "summary": "Australia’s home affairs department said it was struck by a cyberattack, the highest-profile government site to be hit in the unprecedented nationwide wave of hacks.",
+   "img": null
+  },
+  {
+   "id": "a064e79973",
+   "src": "TechCrunch",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "ts": 1797710757,
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "img": null
+  },
+  {
+   "id": "22fde8c031",
+   "src": "Bloomberg",
+   "lang": "EN",
+   "sec": "business",
+   "region": "GLOBAL",
+   "title": "AI Investment Cycle Faces New Financing Challenges",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
+   "ts": 1797704653,
+   "summary": "Ann Miletti, Head of Equity Investments at Allspring Global Investments, joins Bloomberg This Weekend to discuss why she believes the AI earnings cycle has peaked as investors increasingly scrutinize the financing of AI infrastructure and returns on capital spending. Speaking with hosts David Gura and Christina Ruffini, Miletti highlights investment opportunities beyond megacap technology stocks, ",
+   "img": null
+  },
+  {
+   "id": "e2d6470a19",
+   "src": "Bloomberg",
+   "lang": "EN",
+   "sec": "tech",
+   "region": "GLOBAL",
+   "title": "US Chip Export Controls Face Mounting Scrutiny",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-19/us-chip-export-controls-face-mounting-scrutiny-video",
+   "ts": 1797700838,
+   "summary": "Emily Harding, Director of the Intelligence, National Security and Technology Program at the Center for Strategic and International Studies, joins Bloomberg This Weekend to discuss weaknesses in US chip export controls and the uncertainty surrounding potential espionage charges against Alice Huang. Speaking with hosts David Gura and Christina Ruffini, Harding explains how stronger legislation, cor",
+   "img": null
+  },
+  {
+   "id": "ade3061572",
+   "src": "Cinco Días",
+   "lang": "ES",
+   "sec": "business",
+   "region": "GLOBAL",
+   "title": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+   "link": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+   "ts": 1797684819,
+   "summary": "La empresa de logística ha comunicado la brecha a Protección de Datos y pide a sus clientes que desconfíen de mensajes que soliciten dinero o datos personales",
+   "img": "https://imagenes.elpais.com/resizer/v2/2V3EBOLJ5NEYZF7ZILS3HJK2R4.jpg?auth=2c882f4c1f4935e6e53959ed55e1f691a49f204c9feb2cd593c99fd5134b9fca"
+  },
   {
    "id": "41147973fc",
    "src": "Mobile Time",
@@ -44,6 +116,30 @@
    "ts": 1797658677,
    "summary": "Substitutivo de Aguinaldo Ribeiro para o Marco Legal da IA altera 81% do texto aprovado pelo Senado, modifica competências da ANPD e amplia multas para empresas",
    "img": "https://www.mobiletime.com.br/wp-content/uploads/2025/12/pilot-educacao1RDZ-300x169.jpg"
+  },
+  {
+   "id": "bf66bf79d9",
+   "src": "Cinco Días",
+   "lang": "ES",
+   "sec": "business",
+   "region": "GLOBAL",
+   "title": "Lutnick da más munición al Congreso de EE UU",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-19/lutnick-da-mas-municion-al-congreso-de-ee-uu.html",
+   "ts": 1797655200,
+   "summary": "El escándalo de Nvidia une a demócratas y republicanos contra el Gobierno de Trump y amenaza con multiplicar las investigaciones",
+   "img": "https://imagenes.elpais.com/resizer/v2/24E2XFNQ2JNZ7EHVVBALDFOIOY.jpg?auth=466cd64454e96f5c55cb5cb8515c59bd844484de39d1a567888ef659fc43f3a7"
+  },
+  {
+   "id": "036e111c18",
+   "src": "Cinco Días",
+   "lang": "ES",
+   "sec": "business",
+   "region": "GLOBAL",
+   "title": "Los nuevos gigantes tecnológicos ya buscan el billón de dólares de facturación con la magia de la IA",
+   "link": "https://elpais.com/economia/2026-12-19/los-nuevos-gigantes-tecnologicos-ya-buscan-el-billon-de-dolares-de-facturacion-con-la-magia-de-la-ia.html",
+   "ts": 1797653700,
+   "summary": "Anthropic, SpaceX y Amazon Web Services aventuran un crecimiento casi estratosférico con los nuevos negocios. Desafían el liderazgo de las tecnológicas tradicionales",
+   "img": "https://imagenes.elpais.com/resizer/v2/47S6G22WXROCDHWKK2JC7YJA7E.jpg?auth=64813daca160efe7144bc2db6c439e46ddaf403ed590ed454dc794310adff4f8"
   },
   {
    "id": "4452b62297",
@@ -58,6 +154,30 @@
    "img": "https://teletime.com.br/wp-content/uploads/2026/07/Copia-de-Design-sem-nome-2-534x462.webp"
   },
   {
+   "id": "b451fde2fc",
+   "src": "Mobile Time",
+   "lang": "PT",
+   "sec": "telecom",
+   "region": "BR",
+   "title": "Operadoras latino-americanas demonstram interesse no Wi-Fi 7, revela MediaTek",
+   "link": "https://www.mobiletime.com.br/noticias/18/12/2026/mediatek-wi-fi-7/",
+   "ts": 1797646395,
+   "summary": "Apesar de atraso no Wi-Fi 6, os Wi-Fi 7 e 8 devem ter migração natural na América Latina, explica Samir Vani, da MediaTek",
+   "img": "https://www.mobiletime.com.br/wp-content/uploads/2026/04/pilot-wifi3-RDZ-300x169.jpg"
+  },
+  {
+   "id": "0678911426",
+   "src": "Mobile Time",
+   "lang": "PT",
+   "sec": "tech",
+   "region": "BR",
+   "title": "Creditas traz simulação de crédito por meio de agentes de IA",
+   "link": "https://www.mobiletime.com.br/noticias/18/12/2026/creditas-agentes-ia/",
+   "ts": 1797644536,
+   "summary": "A partir deste primeiro modelo, a financeira brasileira prepara sua estrutura para atuar no modelo de business to agente (B2A)",
+   "img": "https://www.mobiletime.com.br/wp-content/uploads/2025/12/pilot-bots3RDZ-300x200.jpg"
+  },
+  {
    "id": "7b74b45ce8",
    "src": "Mobile Time",
    "lang": "PT",
@@ -68,6 +188,30 @@
    "ts": 1797642542,
    "summary": "Projeto público-privado prevê a primeira rede direta que conectará América do Sul, Ásia-Pacífico e Oceania",
    "img": "https://www.mobiletime.com.br/wp-content/uploads/2026/01/pilot-cofreRDZ-300x169.jpg"
+  },
+  {
+   "id": "37e26e6329",
+   "src": "Mobile Time",
+   "lang": "PT",
+   "sec": "telecom",
+   "region": "BR",
+   "title": "IA é o nosso killer app, diz diretor da MediaTek",
+   "link": "https://www.mobiletime.com.br/noticias/18/12/2026/ia-killer-app-mediatek/",
+   "ts": 1797642256,
+   "summary": "O avanço da IA demandará uma mudança na arquitetura de rede para suportar o consumo de tokens por segundo e o Time To First Token, explica Samir Vani",
+   "img": "https://www.mobiletime.com.br/wp-content/uploads/2022/11/Samir2_MediaTek_HM_MT-300x169.jpg"
+  },
+  {
+   "id": "e02d746a0e",
+   "src": "DPL News",
+   "lang": "ES",
+   "sec": "tech",
+   "region": "LATAM",
+   "title": "La IA le devuelve al nutriólogo el tiempo para atender mejor a sus pacientes: HeyNutre",
+   "link": "https://dplnews.com/la-ia-le-devuelve-al-nutriologo-el-tiempo-para-atender-mejor-a-sus-pacientes-heynutre/",
+   "ts": 1797641030,
+   "summary": "La plataforma mexicana HeyNutre utiliza Inteligencia Artificial para automatizar expedientes, planes de alimentación e informes clínicos, con el objetivo de reducir la carga administrativa de los nutriólogos y devolverles más tiempo para atender a sus pacientes, explicó su fundadora, Macarena Gulias, en entrevista con DPL News. La idea surgió de una experiencia personal. Después de […]",
+   "img": "https://dplnews.com/wp-content/uploads/2026/12/dplnews-macarena-gulias-heynutre-jb181226-e1797641227253.jpeg"
   },
   {
    "id": "16718ae024",
@@ -94,16 +238,16 @@
    "img": "https://teletime.com.br/wp-content/uploads/2025/09/parceria-acordo-negocio-acerto-freepik-534x462.webp"
   },
   {
-   "id": "c0b0531901",
-   "src": "Bloomberg",
+   "id": "c4eafe5620",
+   "src": "Ars Technica",
    "lang": "EN",
    "sec": "dc",
    "region": "GLOBAL",
-   "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
-   "ts": 1797635153,
-   "summary": "The natural gas pipeline needed to power a massive data center that Oracle Corp. is building for OpenAI in New Mexico has been delayed by another three months.",
-   "img": null
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "ts": 1797634508,
+   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+   "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
   },
   {
    "id": "2aa0b47971",
@@ -154,6 +298,18 @@
    "img": "https://tiinside.com.br/wp-content/uploads/2024/05/startup-investimento-scaled.webp"
   },
   {
+   "id": "da852f4a0f",
+   "src": "TI Inside",
+   "lang": "PT",
+   "sec": "tech",
+   "region": "BR",
+   "title": "FSB Holding lança plataforma de dados focada em reputação em parceria com Google Cloud",
+   "link": "https://tiinside.com.br/18/12/2026/fsb-holding-lanca-plataforma-de-dados-focada-em-reputacao-em-parceria-com-google-cloud/",
+   "ts": 1797632560,
+   "summary": "A FSB Holding está construindo, com tecnologia Google Cloud, uma plataforma que tem como ambição constituir o maior cubo de dados de reputação do país. A iniciativa faz parte da estratégia de tecnologia e inteligência artificial da companhia e prevê integrar gradualmente informações e conhecimento hoje distribuídos entre suas unidades de negócio, ampliando sua capacidade de análise e de desenvolvi",
+   "img": "https://tiinside.com.br/wp-content/uploads/2026/12/Picture1-1.jpg"
+  },
+  {
    "id": "0d10a09fd1",
    "src": "TI Inside",
    "lang": "PT",
@@ -166,40 +322,16 @@
    "img": "https://tiinside.com.br/wp-content/uploads/2026/07/Governanca-de-IA-1.jpg"
   },
   {
-   "id": "585a7aee60",
-   "src": "Teletime",
-   "lang": "PT",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "Os temas que marcaram as telecomunicações e a cobertura de TELETIME em 2026",
-   "link": "https://teletime.com.br/18/12/2026/telecomunicacoes-2026/",
-   "ts": 1797631782,
-   "summary": "Confirmação da falência da Oi, consolidação do mercado de banda larga, sanção da Lei dos Postes e os avanços na regulação das plataformas digitais e muito mais. Veja a seleção dos principais assuntos que marcaram o mercado de telecomunicações em 2026",
-   "img": "https://www.youtube.com/embed/kG5ucVHY9mM"
-  },
-  {
-   "id": "c730c1e23d",
+   "id": "b83a35a468",
    "src": "TI Inside",
    "lang": "PT",
    "sec": "tech",
    "region": "BR",
-   "title": "Microsoft antecipa para 2027 meta de adoção de criptografia pós-quântica",
-   "link": "https://tiinside.com.br/18/12/2026/microsoft-antecipa-para-2027-meta-de-adocao-de-criptografia-pos-quantica/",
-   "ts": 1797630470,
-   "summary": "A Microsoft antecipou para o fim de 2027 a meta de migração de seus produtos e serviços críticos para modelos de criptografia híbrida, que combinam algoritmos tradicionais com mecanismos de criptografia pós-quântica (PQC). A decisão foi motivada pelo aumento dos riscos de segurança associados aos avanços da inteligência artificial (IA), que podem acelerar a identificação de vulnerabilidades nos al",
-   "img": "https://tiinside.com.br/wp-content/uploads/2024/10/chip-6517875_1280-jpg.webp"
-  },
-  {
-   "id": "f464804326",
-   "src": "TeleSíntese",
-   "lang": "PT",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "Vivo lança hub de agentes de IA para pequenas e médias empresas",
-   "link": "https://telesintese.com.br/vivo-lanca-hub-de-agentes-de-ia-para-pequenas-e-medias-empresas/",
-   "ts": 1797630198,
-   "summary": "Desenvolvida com o Google, plataforma oferece cinco agentes sem custo adicional aos clientes do Gemini, vendido a partir de R$ 90 mensais. O post Vivo lança hub de agentes de IA para pequenas e médias empresas apareceu primeiro em TeleSíntese .",
-   "img": "https://telesintese.com.br/wp-content/uploads/2026/12/Marcelo-Tanner-1024x656.jpg"
+   "title": "Siemens integra agentes de IA ao desenvolvimento de aplicações com governança corporativa",
+   "link": "https://tiinside.com.br/18/12/2026/siemens-integra-agentes-de-ia-ao-desenvolvimento-de-aplicacoes-com-governanca-corporativa/",
+   "ts": 1797631897,
+   "summary": "A Siemens anunciou novos recursos de desenvolvimento headless na Mendix, sua plataforma de desenvolvimento de aplicações low-code, que passa a permitir a criação e modificação de softwares por meio de agentes de inteligência artificial (IA) e ferramentas externas de programação, sem necessidade de utilizar o ambiente visual Studio Pro. A novidade integra a Mendix ao Intelligence Center X, sistema ",
+   "img": "https://tiinside.com.br/wp-content/uploads/2026/11/5-mudancas-que-os-agentes-de-IA-devem-provocar-no-Supply-Chain-1.jpg"
   },
   {
    "id": "7ad2350f0d",
@@ -214,220 +346,28 @@
    "img": "https://teletime.com.br/wp-content/uploads/2026/02/espectro-frequencia-radiofrequencia-freepik-534x462.webp"
   },
   {
-   "id": "d62a01499d",
-   "src": "TechCrunch",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "ts": 1797626906,
-   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "img": null
-  },
-  {
-   "id": "20e7d9f135",
-   "src": "DPL News",
-   "lang": "ES",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "IA, satélites y espectro marcan el próximo capítulo regulatorio de Anatel en Brasil",
-   "link": "https://dplnews.com/ia-satelites-espectro-proximo-capitulo-anatel-brasil/",
-   "ts": 1797626442,
-   "summary": "El informe anual del despacho de Alexandre Freire señala las prioridades de la Anatel para el próximo año.",
-   "img": "https://dplnews.com/wp-content/uploads/2023/10/dplnews_Anatel-Alexandre-Freire-postes_mf.jpg"
-  },
-  {
-   "id": "d86bd67518",
-   "src": "The New York Times",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-   "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-   "ts": 1797624664,
-   "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "4c50912fe4",
-   "src": "Bloomberg",
-   "lang": "EN",
-   "sec": "tech",
-   "region": "GLOBAL",
-   "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
-   "ts": 1797624001,
-   "summary": "The two firms are cautioning against fully automating future AI development",
-   "img": null
-  },
-  {
-   "id": "da8be474ed",
-   "src": "Bloomberg",
-   "lang": "EN",
-   "sec": "business",
-   "region": "GLOBAL",
-   "title": "Synopsys Marks 40 Years as AI Reshapes Chip Design",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video",
-   "ts": 1797622554,
-   "summary": "As Synopsys celebrates its 40th anniversary, CEO Sassine Ghazi reflects on the company's evolution from chip design software to powering increasingly complex intelligent systems. He discusses why AI is an opportunity rather than a threat to its business, how companies including Tesla and SpaceX use its technology, and why Nvidia’s recent leadership turmoil has not affected their strategic partners",
-   "img": null
-  },
-  {
-   "id": "b15e3d04a1",
+   "id": "b45d54d5b1",
    "src": "Impacto TIC",
    "lang": "ES",
-   "sec": "telecom",
-   "region": "LATAM",
-   "title": "CRC propone reglas de atención y uso de IA en telecomunicaciones",
-   "link": "https://impactotic.co/conectividad/telcos/derecho-a-un-asesor-humano-crc-ia/",
-   "ts": 1797621122,
-   "summary": "El proyecto de resolución cambia el régimen de protección de usuarios de Internet y telefonía. Incluye reglas sobre permanencia, validación de identidad y uso de datos para entrenar sistemas de IA. Hay plazo para comentar hasta el 29 de diciembre de 2026.",
-   "img": null
-  },
-  {
-   "id": "212d02175c",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "GLOBAL",
-   "title": "Four Nokia execs to depart amid disagreements with CEO - report",
-   "link": "https://www.datacenterdynamics.com/en/news/four-nokia-execs-to-depart-amid-disagreements-with-ceo-report/",
-   "ts": 1797616846,
-   "summary": "Employees have been informed of the departures",
-   "img": "https://media.datacenterdynamics.com/media/images/nokia_CB_1.d6aad2dd.fill-750x500.jpg"
-  },
-  {
-   "id": "0108d62fcf",
-   "src": "LatamList",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "LATAM",
-   "title": "OXIO completes acquisition of Movistar Mexico",
-   "link": "https://latamlist.com/oxio-completes-acquisition-of-movistar-mexico/",
-   "ts": 1797614787,
-   "summary": "Telecom technology company OXIO completed its acquisition of Movistar Mexico from Telefónica after receiving regulatory approval. OXIO provides… The post OXIO completes acquisition of Movistar Mexico appeared first on LatamList .",
-   "img": "https://latamlist.com/wp-content/uploads/2026/12/Oxio-logo-300x169.png"
-  },
-  {
-   "id": "2737f85dab",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
-   "sec": "dc",
-   "region": "GLOBAL",
-   "title": "Indonesia's MettaDC partners with local real estate firm for two data center projects",
-   "link": "https://www.datacenterdynamics.com/en/news/indonesias-mettadc-partners-with-local-real-estate-firm-for-two-data-center-projects/",
-   "ts": 1797611364,
-   "summary": "Operates partners with Trinland for projects in Karawang and Tangerang",
-   "img": "https://media.datacenterdynamics.com/media/images/trinland_indonesia.2e16d0ba.fill-750x500.png"
-  },
-  {
-   "id": "314d913b57",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
-   "sec": "dc",
-   "region": "GLOBAL",
-   "title": "Iren launches cloud service in Canada",
-   "link": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
-   "ts": 1797610779,
-   "summary": "Iren's cloud platform is now live at its Mackenzie data center",
-   "img": "https://media.datacenterdynamics.com/media/images/IREN_Mackenzie-data-center_data-ha.2e16d0ba.fill-750x500.jpg"
-  },
-  {
-   "id": "b7988ea1b0",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
    "sec": "tech",
-   "region": "GLOBAL",
-   "title": "Nvidia begins to lay out terms for 'regional cloud providers'",
-   "link": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/",
-   "ts": 1797610297,
-   "summary": "Chip company is planning to lease systems rather than sell Vera Rubin GPUs to providers",
-   "img": "https://media.datacenterdynamics.com/media/images/vera-press-rubin-vr-nvl144-cpx-rac.2e16d0ba.fill-750x500.png"
-  },
-  {
-   "id": "562707d1a4",
-   "src": "DatacenterDynamics",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "GLOBAL",
-   "title": "Zain, Ooredoo expand regional tower JV in Middle East",
-   "link": "https://www.datacenterdynamics.com/en/news/zain-ooredoo-expand-regional-tower-jv-in-middle-east/",
-   "ts": 1797609920,
-   "summary": "The telcos finalize the second phase of the tower transaction",
-   "img": "https://media.datacenterdynamics.com/media/images/GettyImages-1492826086.2e16d0ba.fill-750x500.jpg"
-  },
-  {
-   "id": "3ccc9ab3b3",
-   "src": "Cinco Días",
-   "lang": "ES",
-   "sec": "business",
-   "region": "GLOBAL",
-   "title": "Micron se desploma en Bolsa tras decepcionar con sus previsiones y reabre dudas con la IA",
-   "link": "https://cincodias.elpais.com/companias/2026-12-18/micron-se-desploma-en-bolsa-tras-decepcionar-con-sus-previsiones-y-reabre-dudas-con-la-ia.html",
-   "ts": 1797609440,
-   "summary": "La empresa de chips reconoce una ralentización de la demanda en el sudeste asiático, aunque afirma que se ha compensado con otros clientes",
-   "img": "https://imagenes.elpais.com/resizer/v2/TCRJ722KE5IQZNEY6NRINIGM34.jpg?auth=85662f1d616ea978cf57a93a97588559b9d8997b2493cf94d5fc52da224ad815"
-  },
-  {
-   "id": "85f729196b",
-   "src": "TeleSemana",
-   "lang": "ES",
-   "sec": "telecom",
    "region": "LATAM",
-   "title": "Liberty Networks amplía su negocio cloud con AWS y apuesta por la nube híbrida en América Latina",
-   "link": "https://www.telesemana.com/blog/2026/12/18/liberty-networks-amplia-su-negocio-cloud-con-aws-y-apuesta-por-la-nube-hibrida-en-america-latina/",
-   "ts": 1797607078,
-   "summary": "Otra operadora de telecomunicaciones se suma a la oferta de servicios de nube de la mano de un hiperescalador. Liberty Networks anunció junto a AWS Liberty Connected Cloud Services (LCCS), una oferta orientada a llevar la nube híbrida empresarial a Colombia y al resto de América Latina. El objetivo es ampliar el negocio corporativo. Migrar a la nube supone no solo hacer un cambio en los sistema si",
-   "img": "http://www.telesemana.com/wp-content/uploads/2024/05/Red-en-la-nube.jpg"
-  },
-  {
-   "id": "f10f550341",
-   "src": "Utility Dive",
-   "lang": "EN",
-   "sec": "dc",
-   "region": "GLOBAL",
-   "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
-   "link": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
-   "ts": 1797606781,
-   "summary": "The 400-MW, gas-fired Broadwing Energy Center outside Decatur, Illinois, is backed by Google and designed to store more than 2 million tons of CO2 annually on site. It has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
-   "img": "https://imgproxy.divecdn.com/aiovwBcfrMa2KgS1soPIgqDFAEg2kEEwqO9IwIxfmQU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BTURfRGVjYXR1ci5qcGc=.webp"
-  },
-  {
-   "id": "3d6aa7438f",
-   "src": "Convergência Digital",
-   "lang": "PT",
-   "sec": "telecom",
-   "region": "BR",
-   "title": "Provedores de IA têm GPUs retidas nos EUA e se preocupam com o fim do benefício do PIS, Cofins e IPI no dia 31 de dezembro",
-   "link": "https://convergenciadigital.com.br/governo/provedores-de-ia-tem-gpus-retidas-nos-eua-e-se-preocupam-com-o-fim-do-beneficio-do-pis-cofins-e-ipi-no-dia-31-de-dezembro/",
-   "ts": 1797606394,
-   "summary": "\"Não é possível entender correr com o marco legal de IA, se temos todas essas pendências\", posiciona a AbraCloud, entidade que representa mais de 60 provedores de serviços.",
+   "title": "Pymes latinoamericanas siguen rezagadas en IA frente a la Ocde",
+   "link": "https://impactotic.co/inteligencia-artificial/ia-en-pymes-america-latina-brecha-ocde/",
+   "ts": 1797627287,
+   "summary": "La IA en pymes de América Latina crece, pero la distancia con las grandes empresas no se cierra. Datos de la Cepal, la Ocde, Brasil y Colombia muestran la evolución y lo que se proyecta.",
    "img": null
   },
   {
-   "id": "eb5ab81d9f",
-   "src": "Light Reading",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "GLOBAL",
-   "title": "FCC's 7GHz auction plan takes a big step forward",
-   "link": "https://www.lightreading.com/6g/fcc-s-7ghz-auction-plan-takes-a-big-step-forward",
-   "ts": 1797602400,
-   "summary": "The FCC voted to advance plans for a 2028 auction of the 7GHz band for 5G and 6G, setting up a debate over Wi-Fi protections, power levels and small-carrier access.",
-   "img": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf09bca876804f230/68069de33356155de40c3453/FCC_Meeting_Room_Dais-CMR.jpg?width=720&quality=80&disable=upscale"
-  },
-  {
-   "id": "6830aafb70",
-   "src": "Light Reading",
-   "lang": "EN",
-   "sec": "telecom",
-   "region": "GLOBAL",
-   "title": "Eurobites: Nokia facing management exodus – report",
-   "link": "https://www.lightreading.com/operations/eurobites-nokia-facing-management-exodus-report",
-   "ts": 1797594875,
-   "summary": "Also in today's EMEA regional roundup: Eutelsat extends coverage in Namibia; Community Fibre seals broadband deal with Sky; Brussels slaps fine on TikTok.",
-   "img": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt3dfd1fb8f15b6811/69204aab8f97f534acc38f10/Nokia_CEO_Justin_Hotard_at_CMD_2025.jpg?width=720&quality=80&disable=upscale"
+   "id": "23a1468cff",
+   "src": "Revista Electricidad",
+   "lang": "ES",
+   "sec": "dc",
+   "region": "LATAM",
+   "title": "Gremios energéticos reaccionan a nombramiento de Guillermo Ramírez como ministro de Energía",
+   "link": "https://www.revistaei.cl/gremios-energeticos-reaccionan-a-nombramiento-de-guillermo-ramirez-como-ministro-de-energia/",
+   "ts": 1797626637,
+   "summary": "Las asociaciones manifestaron su disposición a colaborar con la nueva autoridad y destacaron la importancia de dar continuidad al trabajo desarrollado durante la gestión de Ximena Rincón. La entrada Gremios energéticos reaccionan a nombramiento de Guillermo Ramírez como ministro de Energía se publicó primero en Revista Electricidad .",
+   "img": null
   }
  ]
 }
