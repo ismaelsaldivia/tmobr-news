@@ -1,0 +1,9 @@
+{
+  "name": "Acrópolis", "short_name": "Acrópolis", "lang": "es",
+  "id": "/acropolis/", "start_url": "/acropolis/?ir", "scope": "/acropolis/",
+  "display": "browser", "background_color": "#0a1838", "theme_color": "#0a1838",
+  "icons": [
+    {"src": "metis-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "metis-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

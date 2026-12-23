@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Acrópolis</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="metis-192.png">
+<link rel="apple-touch-icon" href="metis-192.png">
+<script>
+// Con ?ir, o desde la segunda visita, va directo a Acrópolis. Con ?icono muestra siempre esta página.
+{const D='https://claude.ai/artifact/SDfatCqbmRWAoeVpeP7PSE',q=location.search;let v=0;
+try{v=+localStorage.getItem('v')||0;if(!v)localStorage.setItem('v',Date.now())}catch(e){}
+if(q!=='?icono'&&(q.startsWith('?ir')||(v&&Date.now()-v>180000)))location.replace(D)}
+</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:20px;padding:24px;box-sizing:border-box;background:#0a1838;color:#fff;font:19px/1.5 system-ui,sans-serif;text-align:center}
+img{width:180px;border-radius:40px;box-shadow:0 0 0 2px #e2be70}h1{margin:0;font-size:36px;font-weight:300;color:#f6e2b0}
+a{background:#e2be70;color:#0b1d40;padding:18px 34px;border-radius:20px;text-decoration:none;font-weight:600}p{margin:0;max-width:340px}</style></head>
+<body><img src="metis-192.png" alt="METIS"><h1>Acrópolis</h1>
+<p>Menú de Chrome, tres puntitos, y Crear acceso directo.</p>
+<a href="https://claude.ai/artifact/SDfatCqbmRWAoeVpeP7PSE">Abrir Acrópolis</a></body></html>
